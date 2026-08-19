@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home · Inkwell Blog</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__brand">Inkwell</a>
+      <ul class="navbar__links" data-auth-slot>
+      </ul>
+      <button class="navbar__toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Write. Publish. Repeat.</h1>
+      <p>
+        A simple space for putting your thoughts online — no clutter,
+        just a clean place to write and share what you're working on.
+      </p>
+      <a href="register.html" class="btn btn-primary">Get started</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Latest posts</h2>
+    <div class="blog-grid" id="postGrid">
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Built as part of a frontend learning module. &middot; Inkwell Blog
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard · Inkwell Blog</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__brand">Inkwell</a>
+      <ul class="navbar__links" data-auth-slot></ul>
+      <button class="navbar__toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="dash-header">
+      <div>
+        <h1 id="welcomeMsg">Your dashboard</h1>
+        <p style="color: var(--clr-text-muted); margin: 0;">Manage the posts you've written.</p>
+      </div>
+      <a href="create-blog.html" class="btn btn-primary">+ New post</a>
+    </div>
+
+    <div class="dash-stats">
+      <div class="stat-box">
+        <div class="num" id="statTotal">0</div>
+        <div class="label">Total posts</div>
+      </div>
+      <div class="stat-box">
+        <div class="num" id="statThisMonth">0</div>
+        <div class="label">Published this month</div>
+      </div>
+    </div>
+
+    <table class="dash-table" id="postsTable">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Created</th>
+          <th>Last updated</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="postsTableBody">
+        <!-- filled by dashboard.js -->
+      </tbody>
+    </table>
+    <div id="emptyDash" class="empty-state" style="display:none;">
+      You haven't written anything yet. <a href="create-blog.html">Write your first post</a>.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Built as part of a frontend learning module. &middot; Inkwell Blog</div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
